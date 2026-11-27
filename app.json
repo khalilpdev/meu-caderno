@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "Meu Caderno",
+    "slug": "meu-caderno",
+    "scheme": "meucaderno",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.meucaderno.app"
+    },
+    "android": {
+      "package": "com.meucaderno.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#FAF6EC",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "bundler": "metro",
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": ["expo-router"],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
