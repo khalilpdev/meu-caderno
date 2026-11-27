@@ -3,6 +3,12 @@
 Um caderno digital para iPhone e Android: **uma folha por dia**, login com Google e
 textos que se repetem automaticamente (palavra motivacional, intenção, gratidão…).
 
+> **Projeto pessoal em evolução.** Nasceu como um teste de desenvolvimento com Expo e
+> acabou virando um app de verdade para uso próprio. O MVP está funcional, mas ainda há
+> muito espaço para melhorar — ideias, sugestões e pull requests são bem-vindas.
+>
+> Repositório: <https://github.com/khalilpdev/meu-caderno>
+
 ## O que já funciona
 
 - Login com Google (Supabase OAuth) e sessão persistente.

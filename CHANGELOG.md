@@ -8,6 +8,8 @@ Todas as mudanças relevantes do Meu Caderno. Formato inspirado em
 ### Adicionado
 - Guia `docs/testing.md` para testar no iPhone via Expo Go (LAN, túnel, Supabase/Google,
   checklist e troubleshooting) e seção correspondente no README.
+- Publicação no repositório próprio <https://github.com/khalilpdev/meu-caderno>, com nota
+  no README de que é um projeto pessoal em evolução e aberto a melhorias.
 
 ### Planejado
 - Testes unitários de datas e modelo diário.
